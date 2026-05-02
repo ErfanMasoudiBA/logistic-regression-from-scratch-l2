@@ -136,7 +136,7 @@ Overall, the from-scratch implementation achieved strong performance and provide
 
 ## Repository Structure
 
-text
+```text
 .
 ├── notebooks
 ├── README.md
@@ -145,40 +145,40 @@ text
 ├── accuracy_plot.png
 ├── metrics_plot.png
 └── weight_norm_plot.png
-
+```
 ## How to Run
 
 1. Clone the repository:
 
-bash
+```bash
 git clone https://github.com/ErfanMasoudiBA/logistic-regression-from-scratch-l2.git
-
+```
 2. Go to the project directory:
 
-bash
+```bash
 cd logistic-regression-from-scratch-l2
-
+```
 3. Install dependencies:
 
-bash
+```bash
 pip install -r requirements.txt
-
+```
 4. Run the notebook:
 
-bash
+```bash
 jupyter notebook
-
+```
 ## Requirements
 
 Example `requirements.txt`:
 
-text
+```text
 numpy
 pandas
 matplotlib
 scikit-learn
 jupyter
-
+```
 ## Author
 
 Created as a machine learning practice project for understanding Logistic Regression and L2 Regularization from scratch.
