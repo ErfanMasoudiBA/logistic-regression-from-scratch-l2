@@ -182,16 +182,3 @@ jupyter
 ## Author
 
 Created as a machine learning practice project for understanding Logistic Regression and L2 Regularization from scratch.
-
-
----
-
-## `requirements.txt`
-
-```txt
-numpy
-pandas
-matplotlib
-scikit-learn
-jupyter
-````
