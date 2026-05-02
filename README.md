@@ -36,22 +36,22 @@ The model uses the sigmoid function:
 
 ````python
 sigmoid(z) = 1 / (1 + exp(-z))
-
+````
 The prediction is computed as:
 
-python
+````python
 y_pred = sigmoid(X @ w + b)
-
+````
 The loss function is binary cross-entropy:
 
-python
+````python
 loss = -1/m * sum(y * log(y_pred) + (1 - y) * log(1 - y_pred))
-
+````
 With L2 Regularization, the cost becomes:
 
-python
+````python
 cost = binary_cross_entropy + (lambda / (2m)) * sum(w^2)
-
+````
 ## L2 Regularization
 
 L2 Regularization was added to reduce the size of model weights and prevent overfitting.
